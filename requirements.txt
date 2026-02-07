@@ -1,0 +1,9 @@
+streamlit
+anthropic
+PyPDF2
+pymupdf
+pytesseract
+Pillow
+reportlab
+python-dotenv
+PyYAML

@@ -69,17 +69,21 @@ virtualenv/
 # -----------------------------------------------------------------------------
 # Data Folders
 # -----------------------------------------------------------------------------
-data/textbooks/
-data/exams/
-data/answers/
+data/textbooks/*
+data/exams/*
+data/answers/*
+!data/textbooks/.gitkeep
+!data/exams/.gitkeep
+!data/answers/.gitkeep
 
 # -----------------------------------------------------------------------------
-# Database Files
+# Database Files (legacy, keeping for safety)
 # -----------------------------------------------------------------------------
 *.sqlite
 *.sqlite3
 *.db
 *.db-journal
+exam_builder.db
 
 # -----------------------------------------------------------------------------
 # macOS Files
@@ -119,6 +123,11 @@ coverage.xml
 *.cover
 *.coverage
 .hypothesis/
+tests/test_output/text.txt
+tests/test_output/images/*
+!tests/test_output/images/.gitkeep
+tests/test_data/*
+!tests/test_data/.gitkeep
 
 # -----------------------------------------------------------------------------
 # Logs
